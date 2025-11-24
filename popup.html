@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adjust model-response width</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h3>Model Response Width</h3>
+    <div class="info" id="info">Finding target...</div>
+    <div class="control">
+      <input id="range" type="range" min="100" max="200" step="1" />
+      <div class="value" id="value">100%</div>
+    </div>
+    <div class="actions">
+      <button id="apply">Apply</button>
+      <button id="reset">Reset (100%)</button>
+    </div>
+    <div class="note">This controls elements matching <code>.model-response-text[_ngcontent-*]</code></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

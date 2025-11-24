@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ModelResponse Width Controller",
+  "version": "1.0",
+  "description": "Detects .model-response-text[_ngcontent-*] and lets you adjust width (100%–200%) via injected slider and popup.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Adjust model-response width",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
